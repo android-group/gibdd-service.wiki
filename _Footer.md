@@ -1,1 +1,1 @@
-![android-studio.ru](https://avatars3.githubusercontent.com/u/16405671?v=3&s=200)
+> [android-studio.ru](http://android-studio.ru)
