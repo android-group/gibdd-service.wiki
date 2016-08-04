@@ -1,0 +1,1 @@
+Integration with online service gibdd.ru
