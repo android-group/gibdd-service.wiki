@@ -1,12 +1,12 @@
 * User's Guide
-- Прием обращений
-- Проверка водителя
-- Проверка машины
-- Проверка штрафов
+ - Прием обращений
+ - Проверка водителя
+ - Проверка машины
+ - Проверка штрафов
 
 * Features
-- Integration with online service gibdd.ru
-- OCR
+ - Integration with online service gibdd.ru
+ - OCR
 
 * Releases
-* gibdd-service 1.0
+ - gibdd-service 1.0
