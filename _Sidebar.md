@@ -15,8 +15,8 @@
 * Project
  - [Structure](https://github.com/android-group/gibdd-service/wiki/Structure)
  - Integration
-   + [gibdd.ru](https://github.com/android-group/gibdd-service/wiki/Integration-with-online-service-gibdd.ru)
-   + [dit.mos.ru](https://github.com/android-group/gibdd-service/wiki/Integration-with-API-dit.mos.ru)
+    + [gibdd.ru](https://github.com/android-group/gibdd-service/wiki/Integration-with-online-service-gibdd.ru)
+    + [dit.mos.ru](https://github.com/android-group/gibdd-service/wiki/Integration-with-API-dit.mos.ru)
  - [OCR](https://github.com/android-group/gibdd-service/wiki/OCR)
 
 * Releases
