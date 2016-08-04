@@ -6,7 +6,7 @@
 
 * Project
  - [Structure](https://github.com/android-group/gibdd-service/wiki/Structure)
- - [Integration with online service gibdd.ru]
+ - [Integration with online service gibdd.ru](https://github.com/android-group/gibdd-service/wiki/Integration-with-online-service-gibdd.ru)
  - [OCR](https://github.com/android-group/gibdd-service/wiki/OCR)
 
 * Releases
