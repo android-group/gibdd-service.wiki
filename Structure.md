@@ -1,6 +1,6 @@
 ### Structure of project:
 
-**package ru.android_studio.gibdd_servis;**
+**package ru.android_studio.gibdd-service;**
 
 **camera**
 * Для взаимодействия с камерой телефона
